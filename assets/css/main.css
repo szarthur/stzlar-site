@@ -826,3 +826,6 @@
 .site-pause-box p{font-size:16px; line-height:1.6; color:var(--ink);}
 .site-pause-hours{margin-top:18px; font-size:13px !important; letter-spacing:.12em; text-transform:uppercase; opacity:.7;}
 html.site-paused{overflow:hidden;}
+
+/* Peça esgotada: o selo "Esgotado" ocupa o lugar do "Ver produto" (evita um por cima do outro no hover). */
+.prod-card.is-soldout .prod-view{display:none;}
